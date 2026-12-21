@@ -5,15 +5,14 @@ services:
     ports:
       - "3001:3001"
     environment:
-      #- DOWNLOAD_FOLDER=/app/downloads
+      - DOWNLOAD_FOLDER=/app/downloads
       - PUID=1001
       - PGID=1001
-      - AURRAL_DATA_DIR=/config
-      - LIBRARY_FOLDER=/data
+     # - AURRAL_DATA_DIR=/config
+     # - LIBRARY_FOLDER=/data
     volumes:
-     # - /var/lib/aurral/downloads:/app/downloads
-      - /var/lib/aurral/downloads:/data
+      - /var/lib/aurral/downloads:/app/downloads
+     # - /var/lib/aurral/downloads:/data
      # - /var/lib/aurral/data:/app/backend/data
-      - /var/lib/aurral/data:/config
-     # - /var/lib/aurral/app:/app
-      - /var/lib/aurral/data/_staging:/app/backend/data/_staging
+     # - /var/lib/aurral/data:/config
+      - /var/lib/aurral/data/:/app/backend/data/
