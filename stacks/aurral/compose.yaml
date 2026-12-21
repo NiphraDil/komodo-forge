@@ -9,7 +9,7 @@ services:
       - PUID=1000
       - PGID=1000
     volumes:
-      - /var/lib/aurral/downloads:/app/downloads
+     # - /var/lib/aurral/downloads:/app/downloads
      # - /var/lib/aurral/data:/app/backend/data
       - /var/lib/aurral/data:/config
       - /var/lib/aurral/app:/app
