@@ -15,4 +15,4 @@ services:
      # - /var/lib/aurral/downloads:/data
      # - /var/lib/aurral/data:/app/backend/data
       - /var/lib/aurral/data:/config
-     # - /var/lib/aurral/data/:/app/backend/data/
+      - /var/lib/aurral/data/_staging:/app/backend/data/_staging
